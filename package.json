@@ -1,0 +1,21 @@
+{
+  "name": "smart_backups",
+  "version": "0.1.0",
+  "private": true,
+  "description": "跨平台可视化备份系统（Windows/macOS），支持手动与自动来源，简单分类与可配置存储路径",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "lint": "eslint src --ext .js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "electron": "^31.7.3",
+    "node-cron": "^3.0.3"
+  },
+  "devDependencies": {
+    "eslint": "^9.13.0"
+  }
+}
+
